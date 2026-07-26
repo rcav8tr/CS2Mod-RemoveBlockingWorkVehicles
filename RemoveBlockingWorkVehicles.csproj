@@ -6,7 +6,7 @@
 		<!--The file where mod information which is required for publishing mod on PDX mods are stored-->
 		<PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
 		<Title>Remove Blocking Work Vehicles</Title>
-		<Version>1.0.0</Version>
+		<Version>1.0.1</Version>
 		<Copyright>Copyright © 2026</Copyright>
 		<Description>Remove work vehicles that are blocking other vehicles.</Description>
         <TreatWarningsAsErrors>True</TreatWarningsAsErrors>

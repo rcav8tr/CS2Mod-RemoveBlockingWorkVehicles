@@ -14,8 +14,9 @@ In the example, the farm tractors are preventing the first delivery truck in the
 
 Every 2-3 game minutes, this mod checks for and removes work vehicles that are blocking non-work vehicles.
 A work vehicle blocking another work vehicle is not removed.
-A work vehicle is removed only if it is stationary.
-This gives a moving work vehicle a chance to get out of the way on its own.
+A work vehicle is removed if it is stationary OR if it is moving and more than 40 meters from the vehicle being blocked.
+This gives a nearby moving work vehicle a chance to get out of the way on its own.
+A moving work vehicle farther away should not be blocking but for unknown reasons sometimes continues to block.
 
 # Compatibility
 There are no known compatibility issues with any other mods.

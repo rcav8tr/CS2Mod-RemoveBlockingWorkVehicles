@@ -1,1 +1,1 @@
-﻿- Initial release.
+﻿- Remove moving blocking work vehicles that are more than 40 meters from the vehicle being blocked.
